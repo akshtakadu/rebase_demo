@@ -5,4 +5,8 @@ Line A
 Line B
 Line C
 Feature D
+<<<<<<< HEAD
 >>>>>>> a805d80 (D: feature work)
+=======
+Feature E
+>>>>>>> c067e9d (E: feature work)
