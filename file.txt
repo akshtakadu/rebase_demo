@@ -1,1 +1,8 @@
+<<<<<<< HEAD
 Main overwrite
+=======
+Line A
+Line B
+Line C
+Feature D
+>>>>>>> a805d80 (D: feature work)
